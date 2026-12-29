@@ -171,6 +171,6 @@ def main():
                     if not game.playing:
                         game.start()
 
-        clock.tick(90)
+        clock.tick(91)
         pygame.display.update()
 main()
