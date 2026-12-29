@@ -1,0 +1,5 @@
+.venv/
+.venv312/
+.idea/
+.DS_Store
+__pycache__/
